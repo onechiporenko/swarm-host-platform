@@ -2763,6 +2763,16 @@
     "@types/ember__object" "*"
     "@types/rsvp" "*"
 
+"@types/ember-data@<5":
+  version "4.4.16"
+  resolved "https://registry.yarnpkg.com/@types/ember-data/-/ember-data-4.4.16.tgz#48e9798275480bc73d1e13df0fe1b4f3ed6997c3"
+  integrity sha512-plFqPkgw7n4YlkzvApkQAIhvvYTERlx8PeI2J5gSFtMtsKuoaIo8fXm4w22ZdBQtTzeh/kwvpO2WY8R/d5Ttfg==
+  dependencies:
+    "@types/ember" "*"
+    "@types/ember__error" "*"
+    "@types/ember__object" "*"
+    "@types/rsvp" "*"
+
 "@types/ember-data__adapter@^4.0.0":
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/@types/ember-data__adapter/-/ember-data__adapter-4.0.0.tgz#026acd53795cc81c49090ed5a033ffe40093b0dc"
@@ -2778,11 +2788,11 @@
     "@types/ember-data" "*"
 
 "@types/ember-data__serializer@^4.0.0":
-  version "4.0.0"
-  resolved "https://registry.yarnpkg.com/@types/ember-data__serializer/-/ember-data__serializer-4.0.0.tgz#2e39804691fe89f3095b5d670b0afe6673c7ab15"
-  integrity sha512-hUq9c4XyVsHRSOjVevHdj7c1rG8o9OpC6qZJ4oGUZSvbRDIXHp2YTCUcbx0qqX+ryYyYpZlSeYKYtcVlLvJ4hg==
+  version "4.0.7"
+  resolved "https://registry.yarnpkg.com/@types/ember-data__serializer/-/ember-data__serializer-4.0.7.tgz#5f730f150cc003a1ebe7ce2fc11474a8edb4b5ac"
+  integrity sha512-jm/BpmlA+L6mQzrO5cDBIKlw92LR7hq2r8mzBwXf7n29FdA+DJAbLG6BRYcNnVLYpWk04vnqdzgt8UsCtVslFg==
   dependencies:
-    "@types/ember-data" "*"
+    "@types/ember-data" "<5"
 
 "@types/ember-data__store@^4.0.0":
   version "4.0.0"
